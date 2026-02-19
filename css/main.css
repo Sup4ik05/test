@@ -1,0 +1,67 @@
+/* обращение ко всем html объектам через звёздочку( * ) */
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NZ+Basic:wght@100..400&display=swap'); /*помещать вне селекторов*/ 
+
+.main-text{          /*обращение к классу через точку( . )*/
+    color:darkred
+}
+
+#text-in-p{
+    color: aqua;
+}                          /*обращение к id-шнику через решётку( # )*/ 
+
+#text-in-p-2{
+    color: rgb(35, 185, 48);
+} 
+
+div b{              /*отдельный тег div для обращения к нему в css*/
+    color: blue;         /*можно писать обращения к тегам чезер запятую и в порядкке древа( #text-in-p, div p b, .mait-text{color:red} )(это верное обращение)*/
+}
+
+.main_link{
+    color: coral;
+    text-decoration: none;
+}
+
+.main_link:hover{     /*псевдоклассы пишутся через двоиточие и можно применять к любым тегам и к любым селекторам(теги, id)*/
+    color: fuchsia;
+    text-decoration: overline;
+    text-decoration-color: aqua ;
+}
+
+#first{
+    background: url(https://img.freepik.com/premium-photo/stunning-landscape-photograph-capturing-beauty-rolling-green-hills-bathed-sunlight-with_1086261-2958.jpg?semt=ais_hybrid) no-repeat center center;
+    height: 520px;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#second{
+    height: 2000px;
+}
+
+#ret{
+    text-align: right;
+    font-size: 18px;
+    font-style: normal;  /*курсив без тега i*/
+    font-weight: 400;  /*жырный шрифт без тега b*/
+    font-family: "Playwrite NZ Basic", cursive;  /*на сайте fonts.google.com много разных работающих у всех шрифтов*/
+    font-optical-sizing: auto;
+    text-transform: capitalize;
+    word-spacing: 20px;  /*расстояние между словами*/
+    letter-spacing: 5px;  /*расстояние между буквами в словах*/
+    line-height: 50px;  /*расстояние между строчками*/
+}
+
+#block{
+    background: red;
+    height: 200px;
+    width: 200px;
+    border-top: 5px solid black;   /* размер стиль цвет */
+    border-left: 5px dashed black;
+    border-right: 5px dotted black;
+
+    border-radius: 10px 50%;
+    opacity: 0.4;
+    margin-left: 43%; /* внешний отступ */
+    padding: 5px;  /* внутренний отступ */
+}
