@@ -36,7 +36,8 @@ div b{              /*отдельный тег div для обращения к
 }
 
 #second{
-    height: 2000px;
+    background-color:grey;
+    height: 100px;
 }
 
 #ret{
